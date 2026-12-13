@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**saipriyakumar0109/saipriyakumar0109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sai Priya!
 
-Here are some ideas to get you started:
+### First-year Computer Science and Design student at Easwari Engineering College.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently exploring software development, problem-solving and computer science.
+
+## Currently Learning
+- Data Structures and Algorithms using Java
+- Problem Solving with LeetCode
+- Web Development
+- Git and GitHub
+
+## Technical Skills
+- Languages: Java, C, Python
+- Web: HTML, CSS
+- Tools: Git, GitHub
+
+## My Goals
+- Solve 100 LeetCode problems.
+- Build meaningful projects.
+- Improve my development skills.
+- Explore research and new technologies.
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/k-sai-priya-852084433/)
+- [LeetCode](https://leetcode.com/u/saipriyakumar/)
